@@ -1,0 +1,241 @@
+SYNDICATED FACILITY AGREEMENT
+
+dated 15 March 2025
+
+TECHGLOBAL INDUSTRIES INC.
+as Borrower
+
+THE FINANCIAL INSTITUTIONS LISTED IN SCHEDULE 1
+as Original Lenders
+
+METROPOLITAN BANK N.A.
+as Agent
+
+EUR 150,000,000
+MULTICURRENCY REVOLVING CREDIT FACILITY
+
+================================================================================
+
+PARTIES
+
+(1) TECHGLOBAL INDUSTRIES INC., a corporation organized under the laws of the State of New York (the "Borrower")
+
+(2) THE FINANCIAL INSTITUTIONS listed in Schedule 1 (the "Original Lenders")
+
+(3) METROPOLITAN BANK N.A. as agent of the other Finance Parties (the "Agent")
+
+================================================================================
+
+1. DEFINITIONS
+
+"Availability Period" means the period from the date of this Agreement to 15 March 2028.
+
+"Borrower" means TechGlobal Industries Inc.
+
+"Commitment" means EUR 150,000,000 (one hundred fifty million Euros).
+
+"Facility" means the multicurrency revolving credit facility made available under this Agreement.
+
+"Final Maturity Date" means 15 March 2030.
+
+"EURIBOR" means the Euro Interbank Offered Rate.
+
+"Margin" means:
+(a) 1.75% per annum if the Leverage Ratio is less than 2.0:1;
+(b) 2.00% per annum if the Leverage Ratio is equal to or greater than 2.0:1 but less than 2.5:1;
+(c) 2.25% per annum if the Leverage Ratio is equal to or greater than 2.5:1 but less than 3.0:1;
+(d) 2.50% per annum if the Leverage Ratio is equal to or greater than 3.0:1.
+
+"Signing Date" means 15 March 2025.
+
+================================================================================
+
+2. THE FACILITY
+
+2.1 Facility Amount
+
+The Lenders make available to the Borrower a multicurrency revolving credit facility in an aggregate amount of EUR 150,000,000.
+
+2.2 Available Currencies
+
+Loans may be drawn in EUR, USD, GBP, or CHF.
+
+2.3 Purpose
+
+The Facility shall be used for:
+(a) general corporate purposes;
+(b) working capital requirements;
+(c) permitted acquisitions.
+
+================================================================================
+
+3. INTEREST
+
+3.1 Interest Rate
+
+The rate of interest on each Loan for each Interest Period is:
+(a) for EUR Loans: EURIBOR plus the Margin;
+(b) for USD Loans: SOFR plus the Margin;
+(c) for GBP Loans: SONIA plus the Margin;
+(d) for CHF Loans: SARON plus the Margin.
+
+3.2 Default Interest
+
+If the Borrower fails to pay any amount on its due date, interest shall accrue on the overdue amount at a rate 2% per annum higher than the rate which would have been payable.
+
+3.3 Interest Rate Floor
+
+The aggregate interest rate shall not be less than 0.50% per annum.
+
+================================================================================
+
+4. FINANCIAL COVENANTS
+
+The Borrower shall ensure compliance with the following financial covenants, tested quarterly:
+
+4.1 Leverage Ratio
+
+The ratio of Total Net Debt to EBITDA shall not exceed:
+(a) 3.50:1 for any Test Period ending on or before 31 December 2026;
+(b) 3.25:1 for any Test Period ending after 31 December 2026 but on or before 31 December 2027;
+(c) 3.00:1 for any Test Period ending after 31 December 2027.
+
+4.2 Interest Coverage Ratio
+
+The ratio of EBITDA to Net Finance Charges shall not be less than 4.0:1 for any Test Period.
+
+4.3 Minimum Liquidity
+
+The Borrower shall maintain minimum liquidity (cash and available committed facilities) of not less than EUR 25,000,000 at all times.
+
+4.4 Capital Expenditure
+
+Capital Expenditure in any financial year shall not exceed EUR 30,000,000 without prior Lender consent.
+
+4.5 Dividend Restriction
+
+No dividends or distributions shall be made if:
+(a) a Default is continuing or would result; or
+(b) the Leverage Ratio exceeds 2.5:1.
+
+4.6 Cure Rights
+
+The Borrower may cure a breach of the Leverage Ratio by injecting new equity within 20 Business Days of delivery of the relevant Compliance Certificate, provided that:
+(a) such cure right may only be exercised twice during the life of the Facility;
+(b) the cure amount shall be applied to reduce Total Net Debt.
+
+================================================================================
+
+5. INFORMATION UNDERTAKINGS
+
+5.1 Financial Statements
+
+The Borrower shall deliver:
+
+(a) Annual audited consolidated financial statements within 120 days of financial year end;
+
+(b) Semi-annual unaudited consolidated financial statements within 60 days of the end of each half-year;
+
+(c) Quarterly management accounts within 45 days of each quarter end.
+
+5.2 Compliance Certificate
+
+A Compliance Certificate substantially in the form of Schedule 3 shall be delivered with each set of financial statements, certifying:
+(a) compliance with financial covenants;
+(b) no Default has occurred;
+(c) the applicable Margin.
+
+5.3 Budget
+
+An annual budget for the following financial year shall be delivered within 30 days of each financial year end.
+
+5.4 Notification Requirements
+
+Prompt notification of:
+(a) any Default or Event of Default;
+(b) any litigation exceeding EUR 5,000,000;
+(c) any material change in business;
+(d) any change in auditors.
+
+================================================================================
+
+6. GENERAL UNDERTAKINGS
+
+6.1 Negative Pledge
+
+The Borrower shall not create any Security over its assets except for Permitted Security.
+
+6.2 Disposals
+
+The Borrower shall not dispose of assets exceeding EUR 10,000,000 in aggregate in any financial year without Lender consent.
+
+6.3 Acquisitions
+
+The Borrower shall not make any acquisition exceeding EUR 20,000,000 without Majority Lender consent.
+
+6.4 Change of Business
+
+The Borrower shall not make any material change to the nature of its business.
+
+================================================================================
+
+7. EVENTS OF DEFAULT
+
+7.1 Non-Payment
+
+Failure to pay any amount due within 3 Business Days.
+
+7.2 Financial Covenant Breach
+
+Breach of any financial covenant not cured within the applicable cure period.
+
+7.3 Other Breach
+
+Breach of any other obligation not remedied within 30 days of notice.
+
+7.4 Cross-Default
+
+Default under any other financial indebtedness exceeding EUR 10,000,000.
+
+7.5 Insolvency
+
+Insolvency, bankruptcy, or similar proceedings.
+
+7.6 Material Adverse Change
+
+Any event which has a Material Adverse Effect.
+
+================================================================================
+
+SCHEDULE 1 - ORIGINAL LENDERS
+
+| Lender | Commitment (EUR) |
+|--------|------------------|
+| Metropolitan Bank N.A. | 50,000,000 |
+| European Credit Bank | 40,000,000 |
+| Pacific Finance Corp | 35,000,000 |
+| Atlantic Capital Ltd | 25,000,000 |
+| TOTAL | 150,000,000 |
+
+================================================================================
+
+SCHEDULE 2 - REPORTING CALENDAR
+
+| Report | Frequency | Due Date |
+|--------|-----------|----------|
+| Annual Financial Statements | Annual | 120 days after FYE |
+| Semi-Annual Statements | Semi-Annual | 60 days after period end |
+| Quarterly Management Accounts | Quarterly | 45 days after quarter end |
+| Compliance Certificate | Quarterly | With financial statements |
+| Annual Budget | Annual | 30 days after FYE |
+| Covenant Calculation | Quarterly | With Compliance Certificate |
+
+================================================================================
+
+EXECUTED as a DEED
+
+For and on behalf of TECHGLOBAL INDUSTRIES INC.
+
+For and on behalf of METROPOLITAN BANK N.A. as Agent
+
+Date: 15 March 2025

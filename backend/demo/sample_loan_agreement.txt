@@ -1,0 +1,152 @@
+FACILITY AGREEMENT
+
+dated [DATE]
+
+between
+
+ACME CORPORATION LIMITED
+as Borrower
+
+and
+
+GLOBAL BANK PLC
+as Lender
+
+USD 50,000,000
+TERM LOAN FACILITY
+
+================================================================================
+
+1. DEFINITIONS AND INTERPRETATION
+
+1.1 Definitions
+
+In this Agreement:
+
+"Availability Period" means the period from and including the date of this Agreement to and including 31 December 2025.
+
+"Borrower" means ACME Corporation Limited, a company incorporated in Delaware.
+
+"Commitment" means USD 50,000,000 (fifty million United States Dollars).
+
+"Facility" means the term loan facility made available under this Agreement.
+
+"Final Maturity Date" means 31 December 2030.
+
+"Interest Period" means each period determined in accordance with Clause 5.
+
+"Margin" means 2.50 per cent per annum.
+
+"SOFR" means the Secured Overnight Financing Rate.
+
+================================================================================
+
+2. THE FACILITY
+
+2.1 The Commitment
+
+Subject to the terms of this Agreement, the Lender makes available to the Borrower a term loan facility in an aggregate amount equal to the Commitment.
+
+2.2 Purpose
+
+The Borrower shall apply all amounts borrowed under the Facility towards general corporate purposes and working capital requirements.
+
+================================================================================
+
+3. INTEREST
+
+3.1 Calculation of Interest
+
+The rate of interest on each Loan for each Interest Period is the percentage rate per annum which is the aggregate of:
+(a) the Margin; and
+(b) SOFR.
+
+3.2 Interest Rate Floor
+
+The interest rate shall not be less than 1.00 per cent per annum.
+
+================================================================================
+
+4. FINANCIAL COVENANTS
+
+4.1 Debt to Equity Ratio
+
+The Borrower shall ensure that the ratio of Total Debt to Total Equity does not exceed 3.0:1.0 at any time.
+
+4.2 Interest Coverage Ratio
+
+The Borrower shall ensure that the ratio of EBITDA to Interest Expense is not less than 3.5:1.0 for any Measurement Period.
+
+4.3 Current Ratio
+
+The Borrower shall ensure that the ratio of Current Assets to Current Liabilities is not less than 1.25:1.0 at any time.
+
+4.4 Debt Service Coverage Ratio
+
+The Borrower shall ensure that the ratio of Cash Flow Available for Debt Service to Total Debt Service is not less than 1.20:1.0 for any Measurement Period.
+
+4.5 Testing
+
+Each financial covenant shall be tested quarterly on each Quarter Date.
+
+4.6 Cure Period
+
+If any financial covenant is breached, the Borrower shall have a cure period of 30 days to remedy such breach.
+
+================================================================================
+
+5. INFORMATION UNDERTAKINGS
+
+5.1 Financial Statements
+
+The Borrower shall supply to the Lender:
+
+(a) as soon as they are available, but in any event within 120 days after the end of each of its financial years, its audited consolidated financial statements for that financial year;
+
+(b) as soon as they are available, but in any event within 60 days after the end of each quarter of each of its financial years, its unaudited consolidated financial statements for that quarter.
+
+5.2 Compliance Certificate
+
+The Borrower shall supply to the Lender, with each set of financial statements delivered pursuant to Clause 5.1, a Compliance Certificate signed by an authorised signatory of the Borrower.
+
+5.3 Notification of Default
+
+The Borrower shall notify the Lender of any Default (and the steps, if any, being taken to remedy it) promptly upon becoming aware of its occurrence.
+
+================================================================================
+
+6. EVENTS OF DEFAULT
+
+6.1 Events of Default
+
+Each of the events or circumstances set out in this Clause 6 is an Event of Default:
+
+(a) Non-payment: The Borrower does not pay on the due date any amount payable pursuant to this Agreement.
+
+(b) Financial covenants: Any requirement of Clause 4 is not satisfied.
+
+(c) Other obligations: The Borrower does not comply with any provision of this Agreement (other than those referred to in paragraphs (a) and (b) above).
+
+(d) Misrepresentation: Any representation or statement made or deemed to be made by the Borrower is or proves to have been incorrect or misleading in any material respect.
+
+(e) Insolvency: The Borrower is unable or admits inability to pay its debts as they fall due.
+
+================================================================================
+
+SCHEDULE 1 - REPORTING REQUIREMENTS
+
+1. Annual Financial Statements - Due within 120 days of fiscal year end
+2. Quarterly Financial Statements - Due within 60 days of quarter end  
+3. Compliance Certificate - Due with each set of financial statements
+4. Annual Budget - Due within 30 days of fiscal year start
+5. Material Event Notice - Due promptly upon occurrence
+
+================================================================================
+
+EXECUTED as a DEED on the date first written above.
+
+BORROWER:
+ACME CORPORATION LIMITED
+
+LENDER:
+GLOBAL BANK PLC

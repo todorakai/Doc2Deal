@@ -1,0 +1,32 @@
+# FastAPI and server
+fastapi==0.100.0
+hypercorn==0.14.4
+uvicorn==0.23.2
+python-multipart==0.0.6
+
+# PDF parsing
+pdfplumber==0.10.3
+PyMuPDF==1.23.8
+
+# AI/LLM
+cerebras-cloud-sdk
+httpx
+
+# Database
+supabase
+
+# PDF generation
+reportlab==4.0.8
+
+# Data validation
+pydantic==2.5.2
+pydantic-settings==2.1.0
+
+# Utilities
+python-dotenv==1.0.0
+uuid==1.30
+
+# Testing
+pytest==7.4.3
+pytest-asyncio==0.21.1
+hypothesis==6.92.1

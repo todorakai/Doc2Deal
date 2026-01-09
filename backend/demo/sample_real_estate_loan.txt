@@ -1,0 +1,267 @@
+SENIOR SECURED TERM LOAN FACILITY AGREEMENT
+
+dated 1 June 2025
+
+SKYLINE PROPERTIES LLC
+as Borrower
+
+COMMERCIAL REAL ESTATE BANK
+as Lender
+
+GBP 75,000,000
+SENIOR SECURED TERM LOAN
+
+for the acquisition and refinancing of
+THE MERIDIAN TOWER, LONDON
+
+================================================================================
+
+PARTIES
+
+(1) SKYLINE PROPERTIES LLC, a limited liability company incorporated in Delaware ("Borrower")
+
+(2) COMMERCIAL REAL ESTATE BANK, a bank incorporated in England ("Lender")
+
+================================================================================
+
+1. FACILITY DETAILS
+
+Facility Type: Senior Secured Term Loan
+Facility Amount: GBP 75,000,000
+Currency: Pounds Sterling
+Signing Date: 1 June 2025
+Availability End Date: 30 June 2025
+Final Maturity Date: 1 June 2032
+Loan to Value: Maximum 65%
+Interest Rate: SONIA + 2.75% per annum
+Arrangement Fee: 1.00% of Commitment
+Exit Fee: 0.50% of amount repaid
+
+================================================================================
+
+2. PURPOSE
+
+The Facility shall be used exclusively for:
+
+(a) the acquisition of the Property known as The Meridian Tower, 100 Bishopsgate, London EC2N;
+
+(b) refinancing of existing indebtedness secured on the Property;
+
+(c) payment of transaction costs and fees;
+
+(d) funding of the Interest Reserve Account.
+
+================================================================================
+
+3. SECURITY
+
+The following Security shall be provided:
+
+(a) First ranking legal mortgage over the Property;
+
+(b) Assignment of rental income and insurance proceeds;
+
+(c) Charge over all bank accounts of the Borrower;
+
+(d) Assignment of material contracts including property management agreement;
+
+(e) Subordination of shareholder loans.
+
+================================================================================
+
+4. FINANCIAL COVENANTS
+
+4.1 Loan to Value Ratio (LTV)
+
+The ratio of the Loan to the Market Value of the Property shall not exceed:
+(a) 65% at all times during the first 3 years;
+(b) 60% at all times thereafter.
+
+Tested: Semi-annually based on independent valuation.
+
+4.2 Interest Coverage Ratio (ICR)
+
+The ratio of Net Rental Income to Debt Service shall not be less than:
+(a) 2.00:1 for any Test Period ending on or before 31 May 2027;
+(b) 2.25:1 for any Test Period ending after 31 May 2027.
+
+Tested: Quarterly.
+
+4.3 Debt Service Coverage Ratio (DSCR)
+
+The ratio of Net Operating Income to Total Debt Service shall not be less than 1.40:1.
+
+Tested: Quarterly.
+
+4.4 Debt Yield
+
+The ratio of Net Operating Income to the Loan shall not be less than 8.0%.
+
+Tested: Annually.
+
+4.5 Occupancy Covenant
+
+The Property shall maintain a minimum occupancy rate of 85% by lettable area.
+
+Tested: Quarterly.
+
+4.6 Weighted Average Lease Term (WALT)
+
+The weighted average unexpired lease term shall not be less than 5 years.
+
+Tested: Semi-annually.
+
+================================================================================
+
+5. CASH MANAGEMENT
+
+5.1 Rent Collection Account
+
+All rental income shall be paid into the Rent Collection Account held with the Lender.
+
+5.2 Waterfall
+
+Amounts in the Rent Collection Account shall be applied in the following order:
+(a) Operating expenses and property taxes;
+(b) Insurance premiums;
+(c) Interest payments;
+(d) Scheduled principal amortization;
+(e) Reserve account funding;
+(f) Surplus to Borrower (subject to no Default).
+
+5.3 Interest Reserve
+
+The Borrower shall maintain an Interest Reserve Account with a minimum balance equal to 6 months' interest.
+
+5.4 Capital Expenditure Reserve
+
+The Borrower shall fund a CapEx Reserve of GBP 2.50 per square foot per annum.
+
+================================================================================
+
+6. INFORMATION UNDERTAKINGS
+
+6.1 Financial Reporting
+
+The Borrower shall deliver:
+
+(a) Annual audited financial statements within 120 days of year end;
+
+(b) Quarterly unaudited financial statements within 45 days of quarter end;
+
+(c) Monthly rent roll within 15 days of month end;
+
+(d) Annual property budget within 30 days before each financial year.
+
+6.2 Property Reporting
+
+(a) Semi-annual independent valuation by an approved valuer;
+
+(b) Quarterly occupancy and leasing report;
+
+(c) Annual building condition report;
+
+(d) Prompt notification of any lease termination, renewal, or new letting.
+
+6.3 Compliance Certificate
+
+Quarterly Compliance Certificate certifying:
+(a) Financial covenant compliance;
+(b) No Default;
+(c) Insurance in place;
+(d) No material litigation.
+
+================================================================================
+
+7. COVENANTS
+
+7.1 Property Maintenance
+
+The Borrower shall maintain the Property in good condition and repair.
+
+7.2 Insurance
+
+The Borrower shall maintain:
+(a) Property all-risks insurance for full reinstatement value;
+(b) Loss of rent insurance for 36 months;
+(c) Public liability insurance of GBP 25,000,000;
+(d) Terrorism insurance.
+
+7.3 Leasing
+
+No lease shall be granted, varied, or surrendered without Lender consent if:
+(a) the tenant occupies more than 15% of lettable area;
+(b) the lease term exceeds 15 years;
+(c) rent-free periods exceed 24 months.
+
+7.4 Disposals
+
+No disposal of the Property or any interest therein without Lender consent.
+
+7.5 Further Indebtedness
+
+No additional debt secured on the Property without Lender consent.
+
+================================================================================
+
+8. EVENTS OF DEFAULT
+
+8.1 Payment Default
+
+Failure to pay any amount within 5 Business Days of due date.
+
+8.2 LTV Breach
+
+LTV exceeds 70% and is not cured within 30 days by:
+(a) prepayment; or
+(b) cash collateral deposit.
+
+8.3 ICR/DSCR Breach
+
+ICR falls below 1.75:1 or DSCR falls below 1.20:1.
+
+8.4 Occupancy Breach
+
+Occupancy falls below 75% for two consecutive quarters.
+
+8.5 Major Tenant Default
+
+Any tenant representing more than 20% of rental income defaults on its lease.
+
+8.6 Property Damage
+
+Material damage to the Property not covered by insurance.
+
+================================================================================
+
+SCHEDULE - KEY DATES
+
+| Event | Date |
+|-------|------|
+| Signing Date | 1 June 2025 |
+| First Drawdown | 15 June 2025 |
+| Availability End | 30 June 2025 |
+| First Interest Payment | 1 September 2025 |
+| First Amortization | 1 June 2026 |
+| First Valuation | 1 December 2025 |
+| Final Maturity | 1 June 2032 |
+
+================================================================================
+
+PROPERTY DETAILS
+
+Address: The Meridian Tower, 100 Bishopsgate, London EC2N
+Type: Grade A Office Building
+Size: 250,000 sq ft (NIA)
+Floors: 35
+Year Built: 2018
+Current Valuation: GBP 125,000,000
+Current Occupancy: 92%
+Major Tenants: 
+- GlobalTech Corp (25% of NIA, expires 2033)
+- Atlantic Consulting (15% of NIA, expires 2030)
+- Meridian Law LLP (12% of NIA, expires 2029)
+
+================================================================================
+
+EXECUTED as a DEED on 1 June 2025
